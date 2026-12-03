@@ -1,47 +1,63 @@
-# One-Line Office Joke Laugh-Off
+# One-Line Office Joke Laugh-Off — Remake Entry
 
 [![make.fun](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
-[![Rank](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/rizalarkana77/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1-remake/rank.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
-[![Reward](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/rizalarkana77/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1-remake/reward.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
 
-Entry for the [One-Line Office Joke Laugh-Off](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1) competition on make.fun.
+Competition: https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1
 
-## The line
+## The entry
 
 > I schedule focus time just to read the emails explaining why I never have focus time.
 
-One line, 85 characters, no setup, no stage direction.
+One line. ASCII only. Ends with a period. 85 characters.
 
-## Why this line
+## Why this joke
 
-Office jokes usually reach for the same two props: the printer that
-jams and the Monday that drags. Both are so familiar they read as
-recycled, and a judge comparing pairs will skim straight past them.
+Modern office life runs on two competing rituals: the calendar block and
+the inbox. Everyone schedules "focus time" to escape email — and then
+spends the focus block reading email. That alone is relatable, but the
+punchline goes one step further: the emails are not random. They are the
+thread about the new focus-time policy, the reply-all asking why nobody
+answers during focus hours, the manager's note about too many meetings
+eating the calendar. The inbox literally explains, in writing, why focus
+time never survives contact with the workday.
 
-This line skips both and goes for a structural absurdity instead. It
-starts from something every office worker has lived — blocking out
-"focus time" to escape the noise — and closes the loop: the only
-uninterrupted hour in the day is spent reading the very inbox that
-explains why there is never an uninterrupted hour. The punchline is
-the recursion itself. No explanation is needed, because anyone who
-has ever defended a calendar block only to spend it catching up on
-email already knows exactly how the speaker got here.
+So the joke closes into a loop:
 
-## Verification
+1. You schedule focus time to get away from email.
+2. You spend it reading email.
+3. The email explains why you never have focus time.
+4. Next week, you schedule focus time again.
+
+This remake deliberately uses a different angle (focus-time / inbox) from
+the original entry, so it stands as a new joke rather than a rewording.
+
+## How to run
+
+Requires [Bun](https://bun.sh):
 
 ```sh
-MAKEFUN_OUTPUT_DIR=output node main.ts   # writes and validates entry.txt
-cat output/entry.txt                      # exactly the line above, 85 bytes
+bun run main.ts
 ```
 
-## How it works
+The program:
 
-`main.ts` (Node 22, standard library only) writes the line to
-`$MAKEFUN_OUTPUT_DIR/entry.txt`, then runs named gate checks — 1–200
-characters, plain ASCII, single line, not only whitespace, no trailing
-newline, on-subject, no printer or Monday cliché — and reads the file
-back at the byte level to confirm it matches the entry exactly.
+1. Validates the entry (single line, ASCII only, 40–120 characters, ends
+   with a period, no surrounding whitespace).
+2. Writes it to `output/entry.txt` with **no trailing newline**.
+3. Reads the file back and verifies it byte-for-byte against the source
+   constant.
+4. Prints the sha256 of the file so anyone can confirm the output is
+   exactly reproducible.
+
+Run it twice — the sha256 is identical every time, because the output is
+a pure function of the entry constant.
+
+## Files
+
+- `main.ts` — the entry program (validation, write, byte-level verify).
+- `output/entry.txt` — generated output, exact bytes of the entry.
+- `LICENSE` — MIT.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. See `LICENSE`.
