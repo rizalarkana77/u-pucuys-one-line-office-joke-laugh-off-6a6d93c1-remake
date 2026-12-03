@@ -103,7 +103,8 @@ function main(): void {
   }
 
   const here = dirname(fileURLToPath(import.meta.url));
-  const outputPath = join(here, "output", "entry.txt");
+  const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? join(here, "output");
+  const outputPath = join(outputDir, "entry.txt");
   mkdirSync(dirname(outputPath), { recursive: true });
 
   // Write exactly the entry bytes — no trailing newline, no BOM.
