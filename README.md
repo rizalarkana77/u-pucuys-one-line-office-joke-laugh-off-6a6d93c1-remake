@@ -1,6 +1,8 @@
 # One-Line Office Joke Laugh-Off — Remake Entry
 
 [![make.fun](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
+[![Rank](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/rizalarkana77/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1-remake/rank.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
+[![Reward](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/rizalarkana77/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1-remake/reward.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
 
 Competition: https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1
 
